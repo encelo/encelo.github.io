@@ -28,10 +28,12 @@
       <h1 class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
         {{ .Title | emojify }}
       </h1>
-      <!-- Encelo's change to have a description as a subtitle -->
-      <h2 class="mt-0 text-2xl font-bold text-neutral-450 dark:text-neutral">
-        {{ .Description | emojify }}
-      </h2>
+      {{/* Encelo's change to have a description as a subtitle */}}
+      {{ with .Description }}
+        <p class="mt-0 text-2xl font-bold text-neutral-500 dark:text-neutral">
+          {{ . | emojify }}
+        </p>
+      {{ end }}
       <div class="mt-1 mb-6 text-base text-neutral-500 dark:text-neutral-400 print:hidden">
         {{ partial "article-meta/basic.html" (dict "context" . "scope" "single") }}
       </div>

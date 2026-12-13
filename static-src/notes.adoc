@@ -253,7 +253,7 @@ Some books are targeted to game developers, like:
 
 === CPU
 Important links from Wikipedia about the architecture of a CPU.
-One of the book you could read to learn more on the subject is "_Computer Architecture: A Quantitative Approach_" by David A. Patterson.
+One of the books you could read to learn more on the subject is "_Computer Architecture: A Quantitative Approach_" by David A. Patterson.
 
 * https://en.wikipedia.org/wiki/Von_Neumann_architecture[Von Neumann architecture], https://en.wikipedia.org/wiki/Harvard_architecture[Harvard architecture]
 * https://en.wikipedia.org/wiki/Instruction_pipelining[Instruction pipelining], https://en.wikipedia.org/wiki/Classic_RISC_pipeline[Classic RISC pipeline] -> (fetch, decode, execute, memory access, writeback), https://en.wikipedia.org/wiki/Branch_predication[Branch predication]
@@ -270,7 +270,7 @@ One of the book you could read to learn more on the subject is "_Computer Archit
 * https://en.wikipedia.org/wiki/Symmetric_multiprocessing[Symmetric multiprocessing], https://en.wikipedia.org/wiki/Simultaneous_multithreading[Simultaneous multithreading]
 
 ==== Multi-threading
-One of the book on the topic is "_The Art of Multiprocessor Programming_" by Maurice Herlihy and Nir Shavit
+One of the books on the topic is "_The Art of Multiprocessor Programming_" by Maurice Herlihy and Nir Shavit
 
 * https://en.wikipedia.org/wiki/Amdahl%27s_law[Amdahl's Law]
 * Critical section, mutex, semaphore, https://en.wikipedia.org/wiki/Producer%E2%80%93consumer_problem[Producer-consumer problem], https://en.wikipedia.org/wiki/Dining_philosophers_problem[Dining philosophers problem], https://en.wikipedia.org/wiki/Priority_inversion[Priority inversion], race condition
@@ -375,7 +375,8 @@ One of the book on the topic is "_The Art of Multiprocessor Programming_" by Mau
 * http://www.joshbarczak.com/blog/?p=667[Why Geometry Shaders Are Slow (Unless you’re Intel)] by Joshua Barczak
 * https://www.elopezr.com/temporal-aa-and-the-quest-for-the-holy-trail/[Temporal AA and the Quest for the Holy Trail] by Emilio López
 * https://bgolus.medium.com/anti-aliased-alpha-test-the-esoteric-alpha-to-coverage-8b177335ae4f[Anti-aliased Alpha Test: The Esoteric Alpha To Coverage] by Ben Golus
-* (https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9985-exploring-ray-traced-future-in-metro-exodus.pdf)[Exploring the Ray Traced Future in 'Metro Exodus' (PDF)] https://www.gdcvault.com/play/1026159/Exploring-the-Ray-Traced-Future[(GDC Vault video)] by 4A Games (2019)
+* https://developer.download.nvidia.com/video/gputechconf/gtc/2019/presentation/s9985-exploring-ray-traced-future-in-metro-exodus.pdf[Exploring the Ray Traced Future in 'Metro Exodus' (PDF)] https://www.gdcvault.com/play/1026159/Exploring-the-Ray-Traced-Future[(GDC Vault video)] by 4A Games (2019)
+* https://ipotrick.github.io/site/blogs/practical-efficient-rendergraphs/[Practical, efficient render graphs] by Ipotrick (2026)
 
 ==== Vulkan
 * https://docs.vulkan.org/guide/latest/[Khronos Vulkan Guide]
@@ -445,6 +446,8 @@ Best practices for Arm GPUs (PDF)] by Pete Harris (ARM)
 * https://www.froyok.fr/blog/2024-01-breakdown-syndicate/[Breakdown: Syndicate (2012) - The greasy bloom finally demystified] by Léna "Froyok" Piquet (2024)
 * https://blog.thomaspoulet.fr/posts/anno-1800-frame-analysis/[Anno 1800: Frame Analysis] by Thomas Poulet (2025)
 * https://mamoniem.com/behind-the-pretty-frames-pragmata/[Behind the Pretty Frames: PRAGMATA] by Muhammad A. Moniem (2026)
+* https://blog.simonrodriguez.fr/articles/2026/10/a_frame_analysis_of_hitman_world_of_assassination.html[A frame analysis of Hitman World of Assassination] by Simon Rodriguez (2026)
+* https://xandev.blog.br/studies/timberborn-frame-analysis/[Timberborn Frame Analysis] by Alexandre Libório (2026)
 
 ==== Desktop GPUs Architecture
 * https://engineering.purdue.edu/~smidkiff/KKU/files/GPUIntro.pdf[From Shader Code to a Teraflop: How Shader Cores Work (PDF)] by Kayvon Fatahalian (SIGGRAPH 2009)
@@ -577,3 +580,6 @@ The book "_OpenGL ES 3.0 Programming Guide_" by Dan Ginsburg and Budirijanto Pur
 * https://en.wikipedia.org/wiki/Backpropagation[Backpropagation]
 * https://en.wikipedia.org/wiki/Attention_(machine_learning)[Attention], https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)[Transformer], https://en.wikipedia.org/wiki/Attention_Is_All_You_Need[Attention Is All You Need]
 
+=== Misc
+==== Books
+* https://gitperf.com/[High Performance Git] book by Ted Nyman
